@@ -30,8 +30,7 @@ EXAMPLES:
 4. **refactor**: Refactored code for better readability and maintainability
 5. **update**: Updated dependencies to latest version
 6. **test**: Added unit tests for critical functions
-7. **feat**: Implemented responsive design for mobile devices
-8. **optimize**: Optimized database queries for faster performance
+7. **optimize**: Optimized database queries for faster performance
 
 ### Ветки
 
