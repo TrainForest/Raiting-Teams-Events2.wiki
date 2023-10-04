@@ -23,6 +23,16 @@ https://habr.com/ru/companies/Voximplant/articles/281593/
 
 ### Коммты
 
+EXAMPLES:
+1. feat: Added new feature to the login page
+2. fix: Fixed bug in the registration form
+3. refactor: Refactored code for better readability and maintainability
+4. update: Updated dependencies to latest version
+6. test: Added unit tests for critical functions
+7. feat: Implemented responsive design for mobile devices
+8. doc: Added documentation for API endpoints
+9. optimize: Optimized database queries for faster performance
+
 ### Ветки
 
 - feat. Feature (Новая функция). Ветка ориентированная на создание новых функций
