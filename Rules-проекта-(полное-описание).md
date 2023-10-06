@@ -40,6 +40,11 @@ EXAMPLES:
 
 > EXAMPLE: fix/design-interface-teams
 
+### Linter (красивый код)
 
+использовать Prettier в обязательном порядке для форматирования кода
 
+### Другое
 
+1. структура файлов vue, порядок -> template, script, style
+2. ШРИФТЫ, ЦВЕТА - БРАТЬ ИЗ GLOBAL СТИЛЕЙ
