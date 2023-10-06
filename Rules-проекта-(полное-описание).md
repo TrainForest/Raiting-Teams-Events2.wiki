@@ -2,7 +2,9 @@
 
 ## При обновлении main выполнять 
 
-### MR.Семантическое версионирование (SemVer)
+### Семантическое версионирование (SemVer)
+
+производить для release-tags.json
 
 https://habr.com/ru/companies/Voximplant/articles/281593/ 
 
@@ -21,7 +23,7 @@ https://habr.com/ru/companies/Voximplant/articles/281593/
 ## CI/CD
 это метод разработки приложений, при котором изменения кода в центральном репозитории производятся непрерывно, после чего автоматически выполняется сборка, тестирование и развертывание
 
-### Коммиты
+## Коммиты
 
 EXAMPLES:
 1. **doc**: Added documentation for API endpoints
@@ -32,7 +34,7 @@ EXAMPLES:
 6. **test**: Added unit tests for critical functions
 7. **optimize**: Optimized database queries for faster performance
 
-### Ветки
+## Ветки
 
 - feat. Feature (Новая функция). Ветка ориентированная на создание новых функций
 - fix. Fix (Исправление). Ветка ориентированная на исправление ошибок
@@ -40,11 +42,11 @@ EXAMPLES:
 
 > EXAMPLE: fix/design-interface-teams
 
-### Linter (красивый код)
+## Linter (красивый код)
 
 использовать Prettier в обязательном порядке для форматирования кода
 
-### Другое
+## Другое
 
 1. структура файлов vue, порядок -> template, script, style
 2. ШРИФТЫ, ЦВЕТА - БРАТЬ ИЗ GLOBAL СТИЛЕЙ
