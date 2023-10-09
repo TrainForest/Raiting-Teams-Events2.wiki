@@ -1,5 +1,34 @@
 # Управление проектом
 
+## CI/CD
+это метод разработки приложений, при котором изменения кода в центральном репозитории производятся непрерывно, после чего автоматически выполняется сборка, тестирование и развертывание
+
+## Коммиты
+
+EXAMPLES:
+1. **doc**: Added documentation for API endpoints
+2. **feat**: Added new feature to the login page
+3. **fix**: Fixed bug in the registration form
+4. **refactor**: Refactored code for better readability and maintainability
+5. **update**: Updated dependencies to latest version
+6. **test**: Added unit tests for critical functions
+7. **optimize**: Optimized database queries for faster performance
+
+## Ветки
+Имя веток писать в след. виде:
+{Номер карточки в трелло}-{название задания}
+
+> Example: 128-redesign-main-team-page
+
+## Linter (красивый код)
+
+использовать Prettier в обязательном порядке для форматирования кода
+
+## Другое
+
+1. структура файлов vue, порядок -> template, script, style
+2. ШРИФТЫ, ЦВЕТА - БРАТЬ ИЗ GLOBAL СТИЛЕЙ
+
 ## При обновлении main выполнять 
 
 ### Семантическое версионирование (SemVer)
@@ -19,34 +48,3 @@ https://habr.com/ru/companies/Voximplant/articles/281593/
 - “pre-release”: необязательный, разделенный точками список, отделенный от трех номеров версии знаком минус. Например: “1.2.3-beta.2”. Используется вместо тегов, чтобы “помечать” определенные вехи в разработке. Обычно это “alpha”, “beta”, “release candidate” (“rc”) и производные от них.
 
 - Завершает строку семантической версии метаданные системы сборки. Так же, как и список “pre-release” тегов, он разделен точками ., но отделяет от номеров или тегов его не минус, а плюс. Данную информацию принято игнорировать (примечание переводчика: по феншую номер билда должен идти сюда – но мало кто так делает, очень длинные строки получаются)
-
-## CI/CD
-это метод разработки приложений, при котором изменения кода в центральном репозитории производятся непрерывно, после чего автоматически выполняется сборка, тестирование и развертывание
-
-## Коммиты
-
-EXAMPLES:
-1. **doc**: Added documentation for API endpoints
-2. **feat**: Added new feature to the login page
-3. **fix**: Fixed bug in the registration form
-4. **refactor**: Refactored code for better readability and maintainability
-5. **update**: Updated dependencies to latest version
-6. **test**: Added unit tests for critical functions
-7. **optimize**: Optimized database queries for faster performance
-
-## Ветки
-
-- feat. Feature (Новая функция). Ветка ориентированная на создание новых функций
-- fix. Fix (Исправление). Ветка ориентированная на исправление ошибок
-- test. Test (Тестирование). Ветка ориентированная на тестирование
-
-> EXAMPLE: fix/design-interface-teams
-
-## Linter (красивый код)
-
-использовать Prettier в обязательном порядке для форматирования кода
-
-## Другое
-
-1. структура файлов vue, порядок -> template, script, style
-2. ШРИФТЫ, ЦВЕТА - БРАТЬ ИЗ GLOBAL СТИЛЕЙ
